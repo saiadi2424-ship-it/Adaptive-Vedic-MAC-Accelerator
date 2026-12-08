@@ -1,0 +1,288 @@
+
+*** Running vivado
+    with args -log design_1_vedic_mac_axi_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_vedic_mac_axi_0_0.tcl
+
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Wed Sep  9 16:14:42 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_1_vedic_mac_axi_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:11 ; elapsed = 00:00:07 . Memory (MB): peak = 542.445 ; gain = 219.457
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/SAI KRISHNA S/AppData/Roaming/Xilinx/ip_repo'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/SAI KRISHNA S/ip_repo/vedic_mac_accelerator_1_0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2025.2/Vivado/data/ip'.
+Command: synth_design -top design_1_vedic_mac_axi_0_0 -part xc7z020clg484-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 6204
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 1327.141 ; gain = 542.387
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_vedic_mac_axi_0_0' [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ip/design_1_vedic_mac_axi_0_0/synth/design_1_vedic_mac_axi_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'vedic_mac_axi' [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/vedic_mac_axi.v:3]
+INFO: [Synth 8-6157] synthesizing module 'vedic_mac_accelerator' [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/vedic_mac_accelerator.v:3]
+INFO: [Synth 8-6157] synthesizing module 'adaptive_control_fsm' [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/adaptive_control_fsm.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'adaptive_control_fsm' (0#1) [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/adaptive_control_fsm.v:3]
+INFO: [Synth 8-6157] synthesizing module 'vedic_8x8' [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/vedic_8x8.v:1]
+INFO: [Synth 8-6157] synthesizing module 'vedic_4x4' [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/vedic_4x4.v:1]
+INFO: [Synth 8-6157] synthesizing module 'vedic_2x2' [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/vedic_2x2.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'vedic_2x2' (0#1) [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/vedic_2x2.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'vedic_4x4' (0#1) [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/vedic_4x4.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'vedic_8x8' (0#1) [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/vedic_8x8.v:1]
+INFO: [Synth 8-6157] synthesizing module 'hybrid_rca_cla_16bit' [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/hybrid_rca_cla_16bit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'rca_8bit' [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/rca_8bit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'full_adder' [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/full_adder.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'full_adder' (0#1) [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/full_adder.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'rca_8bit' (0#1) [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/rca_8bit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'cla_4bit' [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/cla_4bit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'cla_4bit' (0#1) [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/cla_4bit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'hybrid_rca_cla_16bit' (0#1) [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/hybrid_rca_cla_16bit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'vedic_mac_accelerator' (0#1) [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/vedic_mac_accelerator.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'vedic_mac_axi' (0#1) [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ipshared/16f4/src/vedic_mac_axi.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_vedic_mac_axi_0_0' (0#1) [c:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.gen/sources_1/bd/design_1/ip/design_1_vedic_mac_axi_0_0/synth/design_1_vedic_mac_axi_0_0.v:53]
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[2] in module vedic_mac_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[1] in module vedic_mac_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[0] in module vedic_mac_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARADDR[1] in module vedic_mac_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARADDR[0] in module vedic_mac_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[2] in module vedic_mac_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[1] in module vedic_mac_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[0] in module vedic_mac_axi is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1456.164 ; gain = 671.410
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1456.164 ; gain = 671.410
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1456.164 ; gain = 671.410
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1456.164 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1527.398 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.051 . Memory (MB): peak = 1527.398 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1527.398 ; gain = 742.645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1527.398 ; gain = 742.645
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1527.398 ; gain = 742.645
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'adaptive_control_fsm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              001 |                               00
+                 EXECUTE |                              010 |                               01
+                    DONE |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'adaptive_control_fsm'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1527.398 ; gain = 742.645
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   16 Bit       Adders := 1     
+	   2 Input    9 Bit       Adders := 1     
+	   3 Input    8 Bit       Adders := 4     
+	   2 Input    5 Bit       Adders := 4     
++---XORs : 
+	   2 Input      4 Bit         XORs := 2     
+	   2 Input      1 Bit         XORs := 40    
+	   3 Input      1 Bit         XORs := 8     
++---Registers : 
+	               32 Bit    Registers := 2     
+	               16 Bit    Registers := 2     
+	                8 Bit    Registers := 4     
+	                6 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 2     
+	   4 Input    8 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 1     
+	   3 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 10    
+	   3 Input    1 Bit        Muxes := 3     
+	   5 Input    1 Bit        Muxes := 4     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3917] design design_1_vedic_mac_axi_0_0 has port S_AXI_BRESP[1] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vedic_mac_axi_0_0 has port S_AXI_BRESP[0] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vedic_mac_axi_0_0 has port S_AXI_RRESP[1] driven by constant 0
+INFO: [Synth 8-3917] design design_1_vedic_mac_axi_0_0 has port S_AXI_RRESP[0] driven by constant 0
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[2] in module design_1_vedic_mac_axi_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[1] in module design_1_vedic_mac_axi_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[0] in module design_1_vedic_mac_axi_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARADDR[1] in module design_1_vedic_mac_axi_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARADDR[0] in module design_1_vedic_mac_axi_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[2] in module design_1_vedic_mac_axi_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[1] in module design_1_vedic_mac_axi_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[0] in module design_1_vedic_mac_axi_0_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 1530.637 ; gain = 745.883
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1530.637 ; gain = 745.883
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1530.637 ; gain = 745.883
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1739.199 ; gain = 954.445
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1739.199 ; gain = 954.445
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1739.199 ; gain = 954.445
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1739.199 ; gain = 954.445
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1739.199 ; gain = 954.445
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1739.199 ; gain = 954.445
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY4 |    15|
+|2     |LUT1   |     2|
+|3     |LUT2   |    41|
+|4     |LUT3   |    21|
+|5     |LUT4   |    66|
+|6     |LUT5   |    32|
+|7     |LUT6   |    80|
+|8     |FDRE   |   110|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1739.199 ; gain = 954.445
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:13 ; elapsed = 00:00:24 . Memory (MB): peak = 1739.199 ; gain = 883.211
+Synthesis Optimization Complete : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1739.199 ; gain = 954.445
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1751.266 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 15 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1855.156 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 635b2814
+INFO: [Common 17-83] Releasing license: Synthesis
+63 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:27 ; elapsed = 00:00:31 . Memory (MB): peak = 1855.156 ; gain = 1293.453
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1855.156 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.runs/design_1_vedic_mac_axi_0_0_synth_1/design_1_vedic_mac_axi_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP design_1_vedic_mac_axi_0_0, cache-ID = 7698dfe5744a64a7
+INFO: [Coretcl 2-1174] Renamed 8 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1855.156 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.runs/design_1_vedic_mac_axi_0_0_synth_1/design_1_vedic_mac_axi_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_vedic_mac_axi_0_0_utilization_synth.rpt -pb design_1_vedic_mac_axi_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Sep  9 16:15:27 2026...

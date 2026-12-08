@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root VersionMajor="1" VersionMinor="15">
+  <GenAppInfo Name="Vivado" Version="2025.2" CL="6299465" TimeStamp="Sat Sep 12 11:17:05 2026"/>
+  <DSA Vendor="xilinx" BoardId="zc702" Name="MAC_Capstone_Platform" VersionMajor="1" VersionMinor="0" Description="Vedic MAC Accelerator Hardware Platform" FeatureRomTimestamp="0" DcpLogicFunctionStripped="false" DcpEncrypt="false" Unified="true" Fixed="true" DefaultOutputType="sd_card">
+    <Host Architecture="x86_64" Interface="pcie"/>
+    <Build UsesPR="true" PlatformState="pre_synth" AcceleratorBinaryContent="bitstream" ValidBinaryContentValues="dcp,bitstream" TopModuleName="design_1_wrapper"/>
+    <Board Name="xilinx.com:zc702:1.4" Vendor="xilinx.com" Part="xc7z020clg484-1" BoardPart="xilinx.com:zc702:part0:1.4">
+      <Images>
+        <Img Type="HDPI" File="zc702_board.jpg"/>
+        <Img Type="MDPI" File=""/>
+        <Img Type="LDPI" File=""/>
+      </Images>
+      <PCIeId Vendor="" Device="" Subsystem=""/>
+    </Board>
+    <Devices>
+      <Device Name="fpga0" Type="8" FpgaDevice="zynq:xc7z020:clg484:-1">
+        <Core Name="OCL_REGION_0" Type="clc_region" ComputeUnits="60">
+          <AvailableResources LUT="52547" REG="105747" BRAM="140" DSP="220"/>
+        </Core>
+      </Device>
+    </Devices>
+    <Files>
+      <File Type="FULL_BIT" Name="MAC_CapstoneProject.bit"/>
+      <File Type="NOC_TRAFFIC" Name="MAC_CapstoneProject.nts"/>
+    </Files>
+  </DSA>
+</Root>

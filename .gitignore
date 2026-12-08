@@ -1,0 +1,65 @@
+# ==============================================================================
+# Vivado / Vitis .gitignore for Adaptive Vedic MAC Accelerator
+# ==============================================================================
+
+# Vivado generated project working directories
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.str
+*.jou
+*.log
+*.pb
+*.dcp
+*.wdb
+*.wcfg
+xsim.dir/
+webtalk*
+usage_statistics_webtalk.*
+vivado*.backup.jou
+vivado*.backup.log
+
+# Allow curated, tracked reports and simulation logs
+!results/**/*.rpt
+!results/**/*.log
+!simulation/results/**/*.log
+
+# Allow Vivado project file & preserved BD/IP sources
+!MAC_CapstoneProject.xpr
+!vivado/project_info/original_MAC_CapstoneProject.xpr
+
+# Large generated hardware binaries / release artifacts (distribute via Releases)
+*.bit
+*.bin
+*.xsa
+*.hdf
+*.mmi
+*.ltx
+
+# Vitis / SDK generated workspace & build outputs (curated sources live in software/vitis/)
+vitis_MAC/
+.rigel_lopper/
+.metadata/
+.analytics/
+.clangd/
+_ide/
+Debug/
+Release/
+build/
+*.elf
+*.o
+*.a
+*.map
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/

@@ -1,0 +1,10 @@
+Time resolution is 1 ps
+PASS: PRODUCT = 156
+PASS: MAC_RESULT = 161
+PASS: A=1 BYPASS PRODUCT = 25
+PASS: A=1 BYPASS MAC = 35
+PASS: B=0 BYPASS MAC = 200
+----------------------------------------
+ALL AXI TESTS PASSED - ERROR COUNT = 0
+----------------------------------------
+$finish called at time : 830 ns : File "C:/Users/SAI KRISHNA S/MAC_CapstoneProject/MAC_CapstoneProject.srcs/sim_1/new/tb_vedic_mac_axi.v" Line 274
